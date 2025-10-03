@@ -1,0 +1,47 @@
+{
+  "id": "b14be0ef-889e-4426-9f8b-7431827666a5",
+  "name": "PhilTaxPDC365V180",
+  "publisher": "Infosoft",
+  "version": "1.0.38101.2",
+  "brief": "PDC for Philippine Taxation for BC2021 v18.12",
+  "description": "PDC for Philippine Taxation for Microsoft Dynamics 365 Business Central 2021 v18.12",
+  "privacyStatement": "https://url.com/",
+  "EULA": "https://url.com/",
+  "help": "https://url.com/",
+  "url": "https://url.com/",
+  "logo": "./Image/ICC Image.png",
+  "target": "OnPrem",
+  "dependencies": [
+    {
+      "id": "63ca2fa4-4f03-4f2b-a480-172fef340d3f",
+      "name": "System Application",
+      "publisher": "Microsoft",
+      "version": "18.12.38101.0"
+    },
+    {
+      "id": "437dbf0e-84ff-417a-965d-ed2bb9650972",
+      "name": "Base Application",
+      "publisher": "Microsoft",
+      "version": "18.12.38101.0"
+    },
+    {
+      "id": "e9371c2e-000b-4cd7-83b1-70e2c7792bb7",
+      "name": "PhilTax365V180",
+      "publisher": "Infosoft",
+      "version": "1.0.38101.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "18.0.0.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 50099
+    }
+    
+  ],
+  "contextSensitiveHelpUrl": "https://url.com/",
+  "showMyCode": true,
+  "runtime": "7.0"
+}
